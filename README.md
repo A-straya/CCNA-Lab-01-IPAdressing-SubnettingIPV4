@@ -83,15 +83,11 @@ This lab demonstrates the configuration of a basic enterprise network connecting
 
 ##  Repository Contents
 
-```text
-CCNA-Lab-01-Basic-Network/
-├── configs
-|   ├── R1.txt
-│   ├── R2.txt
-│   ├── SW1.txt
-│   └── SW2.txt
-├── Basic-Network.pkt
-├── README.md
-├── ping-test.png
-
-```
+-Basic-Network.pkt
+-cnfigs --R1
+        --R2
+        --SW1
+        --SW2
+-pig-test.png
+-topology.png
+-README.md
