@@ -85,13 +85,13 @@ This lab demonstrates the configuration of a basic enterprise network connecting
 
 ```text
 CCNA-Lab-01-Basic-Network/
-├── README.md
-├── Basic-Network.pkt
-├── configs/
-│   ├── R1.txt
+├── configs
+|   ├── R1.txt
 │   ├── R2.txt
 │   ├── SW1.txt
 │   └── SW2.txt
-└── screenshots/
-    └── ping-test.png
+├── Basic-Network.pkt
+├── README.md
+├── ping-test.png
+
 ```
