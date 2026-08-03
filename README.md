@@ -1,92 +1,97 @@
 # CCNA-Lab-01-Basic-Network
 A basic enterprise network connecting two LANs using Cisco routers and switches.
-# CCNA Lab 01 – Basic Network
+
 
 ##  Overview
 
-This lab demonstrates how to build a simple enterprise network using two routers, two switches, and two end devices. The objective is to establish communication between two different LANs through static routing.
+This lab demonstrates the configuration of a basic enterprise network connecting two Local Area Networks (LANs) through two Cisco routers using static routing. The objective is to establish end-to-end communication while practicing essential Cisco IOS configuration commands.
 
 ---
 
-##  Network Topology
-      ```mermaid
-graph LR
+##  Objectives
 
-PC1["💻 PC1
-192.168.10.10/24"]
-
-SW1["🖧 SW1"]
-
-R1["🛣️ R1
-G0/0: 192.168.10.1
-G0/1: 10.0.0.1"]
-
-R2["🛣️ R2
-G0/0: 192.168.20.1
-G0/1: 10.0.0.2"]
-
-SW2["🖧 SW2"]
-
-PC2["💻 PC2
-192.168.20.10/24"]
-
-PC1 --- SW1
-SW1 --- R1
-R1 ---|"10.0.0.0/30"| R2
-R2 --- SW2
-SW2 --- PC2
-```
+* Build a basic enterprise network
+* Configure router interfaces
+* Configure switch management interfaces
+* Assign IPv4 addresses
+* Configure static routing
+* Verify connectivity between both LANs
 
 ---
 
-##  Devices
+## Devices Used
 
-- 2 Cisco Routers
-- 2 Cisco Switches
-- 2 PCs
+| Device       | Quantity |
+| ------------ | -------: |
+| Cisco Router |        2 |
+| Cisco Switch |        2 |
+| PC           |        2 |
 
 ---
 
 ##  IP Addressing
 
-| Device | Interface | IP Address |
-|---------|-----------|------------|
-| PC1 | NIC | 192.168.10.10/24 |
-| R1 | G0/0 | 192.168.10.1/24 |
-| R1 | G0/1 | 10.0.0.1/30 |
-| R2 | G0/1 | 10.0.0.2/30 |
-| R2 | G0/0 | 192.168.20.1/24 |
-| PC2 | NIC | 192.168.20.10/24 |
+| Device | Interface | IP Address       |
+| ------ | --------- | ---------------- |
+| PC1    | NIC       | 192.168.10.10/24 |
+| R1     | G0/0      | 192.168.10.1/24  |
+| R1     | G0/1      | 10.0.0.1/30      |
+| R2     | G0/1      | 10.0.0.2/30      |
+| R2     | G0/0      | 192.168.20.1/24  |
+| PC2    | NIC       | 192.168.20.10/24 |
 
 ---
 
 ##  Configuration
 
-- Configure router interfaces
-- Configure switch management interfaces
-- Configure static routes
-- Save configurations
+* Configure router interfaces
+* Configure switch basic settings
+* Configure static routes
+* Save the configuration
+* Verify interface status
 
 ---
 
 ##  Verification
 
-- Successful ping between PC1 and PC2
-- Verify routing table
-- Verify interface status
+* Successful ping from **PC1** to **PC2**
+* Interfaces are in the **up/up** state
+* Static routes are correctly installed
+* End-to-end connectivity is achieved
 
 ---
 
-## Skills Learned
+##  Technologies
 
-- Cisco IOS
-- IPv4 Addressing
-- Static Routing
-- Basic Enterprise Networking
-- Troubleshooting
+* Cisco IOS
+* IPv4 Addressing
+* Static Routing
+* Cisco Packet Tracer
 
 ---
 
-##  Outcome
+##  Skills Gained
 
-The network achieved successful end-to-end communication using static routing between two LANs.
+* Basic router configuration
+* Switch configuration
+* IPv4 addressing
+* Static routing
+* Network verification
+* Troubleshooting fundamentals
+
+---
+
+##  Repository Contents
+
+```text
+CCNA-Lab-01-Basic-Network/
+├── README.md
+├── Basic-Network.pkt
+├── configs/
+│   ├── R1.txt
+│   ├── R2.txt
+│   ├── SW1.txt
+│   └── SW2.txt
+└── screenshots/
+    └── ping-test.png
+```
