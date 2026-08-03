@@ -9,17 +9,33 @@ This lab demonstrates how to build a simple enterprise network using two routers
 ---
 
 ##  Network Topology
-        PC1
-         |
-       SW1
-         |
-        R1
-=========WAN=========
-        R2
-         |
-       SW2
-         |
-        PC2
+      ```mermaid
+graph LR
+
+PC1["💻 PC1
+192.168.10.10/24"]
+
+SW1["🖧 SW1"]
+
+R1["🛣️ R1
+G0/0: 192.168.10.1
+G0/1: 10.0.0.1"]
+
+R2["🛣️ R2
+G0/0: 192.168.20.1
+G0/1: 10.0.0.2"]
+
+SW2["🖧 SW2"]
+
+PC2["💻 PC2
+192.168.20.10/24"]
+
+PC1 --- SW1
+SW1 --- R1
+R1 ---|"10.0.0.0/30"| R2
+R2 --- SW2
+SW2 --- PC2
+```
 
 ---
 
