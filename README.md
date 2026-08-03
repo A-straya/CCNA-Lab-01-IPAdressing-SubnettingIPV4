@@ -80,14 +80,3 @@ This lab demonstrates the configuration of a basic enterprise network connecting
 * Troubleshooting fundamentals
 
 ---
-
-##  Repository Contents
-
--Basic-Network.pkt
--cnfigs --R1
-        --R2
-        --SW1
-        --SW2
--pig-test.png
--topology.png
--README.md
