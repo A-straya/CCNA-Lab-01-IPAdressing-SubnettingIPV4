@@ -9,8 +9,17 @@ This lab demonstrates how to build a simple enterprise network using two routers
 ---
 
 ##  Network Topology
-
-![Topology](topology.png)
+        PC1
+         |
+       SW1
+         |
+        R1
+=========WAN=========
+        R2
+         |
+       SW2
+         |
+        PC2
 
 ---
 
