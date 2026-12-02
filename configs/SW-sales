@@ -1,0 +1,6 @@
+enable
+configure terminal 
+hostname Sales
+end 
+Write memory 
+copy running-config startup-config 
