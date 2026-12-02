@@ -1,0 +1,103 @@
+<svg width="1000" height="560" viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#010b0e"/>
+      <stop offset="55%" stop-color="#021a22"/>
+      <stop offset="100%" stop-color="#010b0e"/>
+    </linearGradient>
+    <linearGradient id="gGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ffb0"/><stop offset="100%" stop-color="#4dffd1"/>
+    </linearGradient>
+    <linearGradient id="gBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00c8ff"/><stop offset="100%" stop-color="#0078d4"/>
+    </linearGradient>
+    <linearGradient id="gAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffd166"/><stop offset="100%" stop-color="#ff9f1c"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="glowSm" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="fr"><rect width="1000" height="560" rx="16"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#fr)">
+    <rect width="1000" height="560" fill="url(#bg)"/>
+    <g stroke="#0a2e33" stroke-width="1" opacity="0.4">
+      <path d="M0,150 H1000 M0,300 H1000 M0,450 H1000"/>
+      <path d="M250,0 V560 M500,0 V560 M750,0 V560"/>
+    </g>
+    <rect x="6" y="6" width="988" height="548" rx="14" fill="none" stroke="url(#gBlue)" stroke-width="1.5" opacity="0.6"/>
+
+    <text x="500" y="44" text-anchor="middle" font-family="Courier New, monospace" font-size="19" font-weight="bold" fill="url(#gGreen)" filter="url(#glow)">GREENLEAF RETAIL — IPv4 SUBNETTING LAB</text>
+    <text x="500" y="68" text-anchor="middle" font-family="Courier New, monospace" font-size="13" fill="#3f7c82">given block: 192.168.1.0/24 · no inter-subnet routing in this lab</text>
+
+    <!-- Sales side -->
+    <text x="230" y="110" text-anchor="middle" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="url(#gAmber)">SALES — 192.168.1.32/28</text>
+
+    <rect x="140" y="130" width="180" height="46" rx="8" fill="#061417" stroke="url(#gAmber)" stroke-width="1.8"/>
+    <text x="230" y="158" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="url(#gAmber)">SW-Sales</text>
+
+    <line x1="230" y1="176" x2="90" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+    <line x1="230" y1="176" x2="230" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+    <line x1="230" y1="176" x2="370" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+
+    <g font-family="Courier New, monospace">
+      <rect x="40" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="90" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC1</text>
+      <text x="90" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.33</text>
+
+      <rect x="180" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="230" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC2</text>
+      <text x="230" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.34</text>
+
+      <rect x="320" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="370" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC3</text>
+      <text x="370" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.35</text>
+    </g>
+
+    <!-- Warehouse side -->
+    <text x="770" y="110" text-anchor="middle" font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="url(#gBlue)">WAREHOUSE — 192.168.1.0/27</text>
+
+    <rect x="680" y="130" width="180" height="46" rx="8" fill="#061417" stroke="url(#gBlue)" stroke-width="1.8"/>
+    <text x="770" y="158" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="url(#gBlue)">SW-Warehouse</text>
+
+    <line x1="770" y1="176" x2="630" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+    <line x1="770" y1="176" x2="770" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+    <line x1="770" y1="176" x2="910" y2="240" stroke="url(#gGreen)" stroke-width="2"/>
+
+    <g font-family="Courier New, monospace">
+      <rect x="580" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="630" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC4</text>
+      <text x="630" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.1</text>
+
+      <rect x="720" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="770" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC5</text>
+      <text x="770" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.2</text>
+
+      <rect x="860" y="240" width="100" height="56" rx="8" fill="#031419" stroke="url(#gGreen)" stroke-width="1.6" filter="url(#glowSm)"/>
+      <text x="910" y="263" text-anchor="middle" font-size="11" font-weight="bold" fill="url(#gGreen)">PC6</text>
+      <text x="910" y="279" text-anchor="middle" font-size="8.5" fill="#9eefd4">.1.3</text>
+    </g>
+
+    <!-- the "no link" gap in the middle, showing they are isolated at L3 -->
+    <line x1="420" y1="268" x2="580" y2="268" stroke="url(#gAmber)" stroke-width="2" stroke-dasharray="3 7" opacity="0.6"/>
+    <text x="500" y="250" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="url(#gAmber)">no router yet — subnets cannot reach each other</text>
+
+    <!-- VLSM breakdown strip -->
+    <rect x="130" y="350" width="740" height="90" rx="10" fill="#061417" stroke="url(#gGreen)" stroke-width="1" opacity="0.9"/>
+    <text x="500" y="375" text-anchor="middle" font-family="Courier New, monospace" font-size="13" font-weight="bold" fill="url(#gGreen)">VLSM BREAKDOWN — 192.168.1.0/24</text>
+    <text x="500" y="397" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#9eefd4">Warehouse needs 20 hosts -&gt; /27 (30 usable) -&gt; 192.168.1.0 – .31</text>
+    <text x="500" y="416" text-anchor="middle" font-family="Courier New, monospace" font-size="11" fill="#e6c27a">Sales needs 10 hosts -&gt; /28 (14 usable) -&gt; 192.168.1.32 – .47</text>
+    <text x="500" y="432" text-anchor="middle" font-family="Courier New, monospace" font-size="10" fill="#3f7c82">192.168.1.48 – .255 left unused / reserved for future growth</text>
+
+    <rect x="400" y="470" width="200" height="34" rx="17" fill="none" stroke="url(#gGreen)" stroke-width="1.5"/>
+    <text x="500" y="492" text-anchor="middle" font-family="Courier New, monospace" font-size="12" font-weight="bold" fill="url(#gGreen)">SUBNETS CORRECTLY SIZED</text>
+
+    <text x="30" y="530" font-family="Courier New, monospace" font-size="11" fill="#2d4d52">🟢 same-subnet link (works)    🟠 cross-subnet (no router = fails, by design)</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo3MGIwODA5ZS05ZDkwLTRjMDctOTk4My0wNDc1ZTQ3MTUzZjcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaMRNBJM7dEZxIi5OqS1lGwoAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozMjhkODM4OS1hODhmLTRiOWYtYmJjNy1kYjE1Y2M0MjM3NTNscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoJ4kOwZuPjnm2/niXFof/2QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggSBH4yZogUpZZWHfbMMy9TGwVQN1wAJC6TGHkHECKo8SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaCX1abZCo/LCAYBKS51+pagAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYILKTW1+CYZtPBq5QYkmqojs7Df+s3n2sVvG/liSaCJ3YZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GR3MZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjcwYjA4MDllLTlkOTAtNGMwNy05OTgzLTA0NzVlNDcxNTNmNy9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQ5OTliMDAxLWFiNGItNGNlZi1iYmM5LTYxOGVkMDMwMDNhN3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBIEfjJmiBSlllYd9swzL1MbBVA3XAAkLpMYeQcQIqjxKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMt6+cwlVvrY+mOCb6jNlxMFwqOJA0R+SQMQswaU3YSaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggdkrHd8g0mxUBbTXP8gHqLujJZZDdCQBJCBNay+CzIxB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQAEBJaGrWF9Bj/Wbi9I5GpMtmhyuF3+1+IohRB45CGjOLLBbBDxzXOdK41Y/Ap/jfD81OzF4MNZRy08PtcSY9zM=</c2pa:manifest></metadata></svg>
