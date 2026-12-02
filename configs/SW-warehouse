@@ -1,0 +1,6 @@
+enbale 
+configure terminal 
+hostname warehouse 
+end 
+write memory 
+copy running-config startup-config 
